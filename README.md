@@ -22,6 +22,12 @@ All of the watson-tts-python dependencies are installed at once with `pip`:
 pip install -r requirements.txt
 ```
 
+**Optional:** Reading `.xlsx` input files requires `openpyxl`. CSV input works without it. To install it:
+
+```
+pip install -r requirements-excel.txt
+```
+
 **Note:**  If receiving an SSL Certificate error (CERTIFICATE_VERIFY_FAILED) when running the python scripts, try the following commands to tell python to use the system certificate store.
 
 **_Windows_**
